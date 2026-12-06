@@ -1,0 +1,49 @@
+{
+  "name": "dsh-win-topmost",
+  "version": "1.0.0",
+  "description": "DSH 插件 · 窗口置顶：把 DSH NEXT 主窗口钉在所有窗口之上（Win32 SetWindowPos，不抢焦点、不改 app.asar），并被挡住了会自动补回。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "window",
+    "topmost",
+    "always-on-top"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "meta": {
+      "title": {
+        "zh": "窗口置顶",
+        "en": "Always on Top"
+      },
+      "description": {
+        "zh": "把 DSH NEXT 主窗口钉在所有窗口之上：agent 弹出的浏览器/子窗口再也盖不住它。走 Win32 SetWindowPos，不抢焦点、不弹窗、不改 app.asar；被系统或其它程序重置后自动补回。",
+        "en": "Pins the DSH NEXT main window above everything else via Win32 SetWindowPos: agent-popup windows can no longer cover it. No focus stealing, no app.asar patching, and the pin is restored if it gets reset."
+      }
+    }
+  }
+}

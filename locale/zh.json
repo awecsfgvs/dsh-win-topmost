@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "窗口置顶 (dsh-win-topmost)",
+    "description": "把 DSH NEXT 主窗口钉在所有窗口之上，agent 弹出的浏览器窗口再也盖不住它。走 Win32 SetWindowPos（不抢焦点、不弹窗、不改 app.asar），被系统或其它窗口重置后自动补回；间隔、强制提升、目标进程名都可配。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Always on Top (dsh-win-topmost)",
+    "description": "Pins the DSH NEXT main window above every other window so agent-popup browsers can no longer cover it. Uses Win32 SetWindowPos (no focus stealing, no dialogs, no app.asar patching) and restores the pin whenever something resets it. The check interval, forced raise and the target executable name are configurable."
+  }
+}
